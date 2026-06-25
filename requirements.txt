@@ -1,0 +1,24 @@
+streamlit>=1.32
+python-dotenv
+
+# LangChain / LangGraph - RAG pipeline
+langchain-core
+langchain-text-splitters
+langchain-community
+langchain-huggingface
+langchain-groq
+langgraph
+pydantic
+
+# Embeddings + vector store + document loading
+sentence-transformers
+faiss-cpu
+pypdf
+tiktoken
+
+# Guardrail model client (NVIDIA's OpenAI-compatible endpoint)
+openai
+
+# Health Companies tab
+yfinance
+pandas
